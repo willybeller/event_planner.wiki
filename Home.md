@@ -40,12 +40,3 @@ Event Planner est composé de deux parties :
 | **Backend** | ASP.NET Core 8, Entity Framework, SQLite, JWT |
 | **Frontend** | Alpine.js, Tailwind CSS, Font Awesome |
 | **Base de données** | SQLite avec migrations EF Core |
-
-## 📚 Navigation
-
-- **[🚀 Getting Started](Getting-Started)** - Commencer ici !
-- **[🔧 API Documentation](API-Documentation)** - Endpoints et modèles
-- **[🎨 Frontend Documentation](Frontend-Documentation)** - Interface utilisateur
-- **[📊 Database Schema](Database-Schema)** - Structure des données
-- **[🔐 Authentication Guide](Authentication-Guide)** - Sécurité et JWT
-- **[🔒 Private Events System](Private-Events-System)** - Événements privés
